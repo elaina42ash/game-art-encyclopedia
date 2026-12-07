@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="理解视觉系统如何从边缘、轮廓和结构关系识别对象。">
+  <title>形态识别与物体识别 · 游戏美术专业图文百科全书</title>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/reader.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="../index.html" aria-label="游戏美术专业图文百科全书首页">
+        <span class="wordmark-abbreviation">GAE.</span>
+        <span class="wordmark-name" lang="en">Game Art Encyclopedia</span>
+      </a>
+      <nav class="header-nav" aria-label="全站导航">
+        <a href="../index.html">首页</a>
+        <a href="../index.html#chapters" aria-current="location">知识体系</a>
+      </nav>
+      <a class="global-search" href="../search.html">
+        <span class="search-icon" aria-hidden="true"></span><span>搜索</span>
+      </a>
+    </div>
+  </header>
+  <div class="reader" data-reader>
+    <aside class="reading-panel reader-tree" id="reading-tree">
+      <nav class="tree" aria-labelledby="reading-tree-heading">
+        <h2 class="panel-title" id="reading-tree-heading">视觉基础</h2>
+          <details class="tree-branch">
+            <summary>01.01 艺术概论</summary>
+            <a class="tree-chapter-link" href="../chapters/01.01.html">章节总览</a>
+            <ol class="tree-topics">
+              <li><a href="01.01.01.html"><span class="code-label">01.01.01</span>艺术的概念与研究对象</a></li>
+              <li><a href="01.01.02.html"><span class="code-label">01.01.02</span>艺术的功能与社会文化语境</a></li>
+              <li><a href="01.01.03.html"><span class="code-label">01.01.03</span>视觉艺术的类型与媒介</a></li>
+              <li><a href="01.01.04.html"><span class="code-label">01.01.04</span>作品、作者、观者与语境</a></li>
+              <li><a href="01.01.05.html"><span class="code-label">01.01.05</span>艺术创作与创造性活动</a></li>
+              <li><a href="01.01.06.html"><span class="code-label">01.01.06</span>艺术表现、再现与抽象</a></li>
+              <li><a href="01.01.07.html"><span class="code-label">01.01.07</span>美学与审美经验基础</a></li>
+              <li><a href="01.01.08.html"><span class="code-label">01.01.08</span>艺术风格、流派与历史演变</a></li>
+              <li><a href="01.01.09.html"><span class="code-label">01.01.09</span>艺术批评、作品分析与评价</a></li>
+              <li><a href="01.01.10.html"><span class="code-label">01.01.10</span>艺术、设计与工艺的关系</a></li>
+              <li><a href="01.01.11.html"><span class="code-label">01.01.11</span>当代视觉文化与数字艺术</a></li>
+              <li><a href="01.01.12.html"><span class="code-label">01.01.12</span>视觉艺术基础与游戏美术的关系</a></li>
+            </ol>
+          </details>
+          <details class="tree-branch" open>
+            <summary>01.02 观察与视觉感知</summary>
+            <a class="tree-chapter-link" href="../chapters/01.02.html">章节总览</a>
+            <ol class="tree-topics">
+              <li><a href="01.02.01.html"><span class="code-label">01.02.01</span>视觉系统与视觉信息输入</a></li>
+              <li><a href="01.02.02.html"><span class="code-label">01.02.02</span>感觉、知觉与认知</a></li>
+              <li><a href="01.02.03.html"><span class="code-label">01.02.03</span>观察行为与观察方法</a></li>
+              <li><a href="01.02.04.html"><span class="code-label">01.02.04</span>客观刺激、主观知觉与观察偏差</a></li>
+              <li><a href="01.02.05.html"><span class="code-label">01.02.05</span>图形与背景组织</a></li>
+              <li><a href="01.02.06.html"><span class="code-label">01.02.06</span>格式塔知觉组织原则</a></li>
+              <li><a href="01.02.07.html"><span class="code-label">01.02.07</span>注意、焦点与视觉显著性</a></li>
+              <li><a href="01.02.08.html"><span class="code-label">01.02.08</span>视觉错觉与知觉误差</a></li>
+              <li><a href="01.02.09.html"><span class="code-label">01.02.09</span>深度、空间与立体知觉</a></li>
+              <li><a href="01.02.10.html"><span class="code-label">01.02.10</span>视觉恒常性与知觉稳定</a></li>
+              <li><a href="01.02.11.html" aria-current="page"><span class="code-label">01.02.11</span>形态识别与物体识别</a></li>
+              <li><a href="01.02.12.html"><span class="code-label">01.02.12</span>视觉搜索、信息负荷与观察效率</a></li>
+            </ol>
+          </details>
+          <details class="tree-branch">
+            <summary>01.03 素描与描写基础</summary>
+            <a class="tree-chapter-link" href="../chapters/01.03.html">章节总览</a>
+            <ol class="tree-topics">
+              <li><a href="01.03.01.html"><span class="code-label">01.03.01</span>描画概论与素描类型</a></li>
+              <li><a href="01.03.02.html"><span class="code-label">01.03.02</span>素描工具、材料与画面准备</a></li>
+              <li><a href="01.03.03.html"><span class="code-label">01.03.03</span>线条、轮廓与笔触表现</a></li>
+              <li><a href="01.03.04.html"><span class="code-label">01.03.04</span>动态速写与姿态捕捉</a></li>
+              <li><a href="01.03.05.html"><span class="code-label">01.03.05</span>比例测量与形体定位</a></li>
+              <li><a href="01.03.06.html"><span class="code-label">01.03.06</span>结构素描与形体构建</a></li>
+              <li><a href="01.03.07.html"><span class="code-label">01.03.07</span>明暗素描与调子表现</a></li>
+              <li><a href="01.03.08.html"><span class="code-label">01.03.08</span>质感描写与边缘控制</a></li>
+              <li><a href="01.03.09.html"><span class="code-label">01.03.09</span>静物与物体素描</a></li>
+              <li><a href="01.03.10.html"><span class="code-label">01.03.10</span>人物与肖像素描</a></li>
+              <li><a href="01.03.11.html"><span class="code-label">01.03.11</span>动物与自然形态描写</a></li>
+              <li><a href="01.03.12.html"><span class="code-label">01.03.12</span>风景、建筑与空间写生</a></li>
+              <li><a href="01.03.13.html"><span class="code-label">01.03.13</span>想象绘制、设计草图与绘画过程</a></li>
+            </ol>
+          </details>
+      </nav>
+    </aside>
+    <main class="reader-main" id="main-content">
+      <article class="reader-inner">
+        <header class="reader-head">
+          <nav class="breadcrumbs" aria-label="当前位置">
+            <a href="../index.html#chapters">视觉基础</a><span aria-hidden="true">/</span>
+            <a href="../chapters/01.02.html">观察与视觉感知</a><span aria-hidden="true">/</span>
+            <span aria-current="page">01.02.11</span>
+          </nav>
+          <h1>形态识别与物体识别</h1>
+          <p class="english-title" lang="en">Shape Perception &amp; Object Recognition</p>
+        </header>
+        <div class="reader-tools">
+          <button class="small-button" type="button" data-panel-toggle="tree" aria-controls="reading-tree" aria-expanded="true">知识目录</button>
+          <button class="small-button" type="button" data-panel-toggle="contents" aria-controls="reading-contents" aria-expanded="true">本页目录</button>
+        </div>
+        <div class="manuscript">
+<div class="learning-box"><h2>学习目标</h2><ul><li>区分形态知觉与物体识别。</li><li>理解边缘和轮廓。</li><li>认识整体与部件加工。</li><li>将识别规律用于游戏资产设计。</li></ul></div><figure class="diagram"><svg viewBox="0 0 900 270" role="img" aria-label="从边缘和特征到对象识别"><g><rect x="25" y="70" width="145" height="110" rx="12" fill="#eaf1f6" stroke="#9eb5c9"/><text x="97" y="115" text-anchor="middle" class="svg-title">视觉输入</text><text x="97" y="142" text-anchor="middle" class="svg-sub">明暗 · 颜色</text><rect x="205" y="70" width="145" height="110" rx="12" fill="#edf5f0" stroke="#a7c6b4"/><text x="277" y="115" text-anchor="middle" class="svg-title">边缘轮廓</text><text x="277" y="142" text-anchor="middle" class="svg-sub">方向 · 曲率</text><rect x="385" y="70" width="145" height="110" rx="12" fill="#f8f0e5" stroke="#dcc59f"/><text x="457" y="115" text-anchor="middle" class="svg-title">形态结构</text><text x="457" y="142" text-anchor="middle" class="svg-sub">部件 · 关系</text><rect x="565" y="70" width="145" height="110" rx="12" fill="#f2eef6" stroke="#c7b5d8"/><text x="637" y="115" text-anchor="middle" class="svg-title">类别匹配</text><text x="637" y="142" text-anchor="middle" class="svg-sub">经验 · 语境</text><rect x="745" y="70" width="130" height="110" rx="12" fill="#edf2f5" stroke="#b8c7d2"/><text x="810" y="115" text-anchor="middle" class="svg-title">识别</text><text x="810" y="142" text-anchor="middle" class="svg-sub">对象身份</text></g><g stroke="#66839b" stroke-width="2.2"><path d="M170 125 H197 M350 125 H377 M530 125 H557 M710 125 H737"/></g><text x="450" y="230" text-anchor="middle" class="svg-note">这是教学用简化模型；真实识别过程存在并行加工与反馈。</text></svg><figcaption>图 1｜对象识别需要整合轮廓、结构、类别知识和上下文线索。</figcaption></figure><h2 id='toc-01'>学习目标</h2>
+<ul>
+<li>理解形态知觉与物体识别的基本过程。</li>
+<li>认识边缘、轮廓、特征和结构关系在识别中的作用。</li>
+<li>理解整体识别、部件识别和上下文线索之间的关系。</li>
+<li>认识面孔识别的特殊性和视觉失认的基本概念。</li>
+<li>将物体识别规律用于角色、敌人、道具和场景资产的可读性设计。</li>
+</ul>
+<hr />
+<h2 id='toc-02'>01.02.11.01 从视觉特征到对象识别</h2>
+<h3 id='toc-03'>一、识别不只是看见轮廓</h3>
+<p>观察者需要从视觉输入中提取边缘、方向、曲率、颜色、纹理和空间关系，并将这些特征组织为可能的对象。</p>
+<h3 id='toc-04'>二、形态知觉</h3>
+<p>形态知觉（Shape Perception）关注视觉系统如何从边界和局部特征形成形状经验。形状既可以通过轮廓识别，也可以通过体块、表面和空间关系理解。</p>
+<h3 id='toc-05'>三、对象识别</h3>
+<p>物体识别（Object Recognition）指将当前视觉对象与记忆中的类别或具体对象联系起来的过程。识别需要结合形态特征、对象结构、视角、上下文和经验。</p>
+<hr />
+<h2 id='toc-06'>01.02.11.02 边缘、轮廓与形状特征</h2>
+<h3 id='toc-07'>一、边缘</h3>
+<p>边缘通常对应图像中亮度、颜色或纹理发生变化的位置。边缘信息有助于分割区域和提取对象轮廓。</p>
+<h3 id='toc-08'>二、轮廓</h3>
+<p>轮廓（Contour）是对象边界的视觉表达。轮廓的方向、曲率、转折和连续性会影响对象识别。</p>
+<h3 id='toc-09'>三、形状特征</h3>
+<p>识别可能依赖整体长宽比例、主要凸起和凹陷、方向和姿态、对称与不对称、局部部件关系，以及典型轮廓组合。</p>
+<h3 id='toc-10'>四、对游戏美术的意义</h3>
+<p>角色、敌人和道具需要在实际游戏视角和观看距离下保持清晰轮廓。细节丰富不等于识别准确，整体形态往往先于局部纹理被玩家捕捉。</p>
+<hr />
+<h2 id='toc-11'>01.02.11.03 整体、部件与结构关系</h2>
+<h3 id='toc-12'>一、整体识别</h3>
+<p>某些对象可以通过整体轮廓和典型结构快速识别。即使局部细节缺失，观察者仍可能判断其类别。</p>
+<h3 id='toc-13'>二、部件识别</h3>
+<p>复杂对象可能通过部件组合进行理解。例如，机械对象的主体、支撑、连接和操作部件会共同构成其功能形态。</p>
+<h3 id='toc-14'>三、结构关系</h3>
+<p>对象识别不仅取决于部件是否存在，也取决于部件之间的位置、方向、比例和连接关系。</p>
+<h3 id='toc-15'>四、识别的视角变化</h3>
+<p>对象在不同视角下的投影会发生变化。视觉系统需要利用结构线索和经验，在不同视角之间保持对象身份的一致理解。</p>
+<hr />
+<h2 id='toc-16'>01.02.11.04 上下文、类别与经验</h2>
+<h3 id='toc-17'>一、上下文线索</h3>
+<p>对象周围的场景、其他对象和任务信息可能帮助识别。例如，某个物体出现在工作台上时，观察者可能优先将其解释为工具。</p>
+<h3 id='toc-18'>二、类别知识</h3>
+<p>类别知识可以帮助观察者快速理解不完整或模糊对象，但也可能造成先入为主的误判。</p>
+<h3 id='toc-19'>三、典型性与识别</h3>
+<p>某些对象具有类别中较典型的形态特征；另一些对象则具有特殊、罕见或经过风格化处理的外观。设计者需要判断是否希望对象快速被归类，还是希望玩家先产生陌生感。</p>
+<hr />
+<h2 id='toc-20'>01.02.11.05 面孔识别与特殊对象识别</h2>
+<h3 id='toc-21'>一、面孔识别</h3>
+<p>面孔识别（Face Recognition）不仅依赖眼、鼻、口等局部部件，也依赖部件之间的整体配置关系。面孔通常具有高度社会意义，因此受到专门研究。</p>
+<h3 id='toc-22'>二、整体配置</h3>
+<p>眼睛、鼻子和嘴巴的位置关系会影响面孔身份判断。局部特征相似并不保证两张脸被识别为同一个人。</p>
+<h3 id='toc-23'>三、视觉失认</h3>
+<p>视觉失认（Visual Agnosia）是神经心理学中的一类临床概念，指在基本视觉能力相对保留的情况下，对某些视觉对象识别出现困难。它涉及不同类型和复杂机制，本书只将其作为说明“视觉输入与对象识别并非同一过程”的边界案例，不展开临床诊断。</p>
+<hr />
+<h2 id='toc-24'>01.02.11.06 物体识别规律在游戏美术中的应用</h2>
+<h3 id='toc-25'>一、角色识别</h3>
+<p>角色需要通过轮廓、比例、装备、姿态和阵营特征形成身份区分。</p>
+<h3 id='toc-26'>二、敌人识别</h3>
+<p>敌人的外形应帮助玩家区分威胁类型、攻击方式和行为状态。识别线索应与实际战斗信息相匹配。</p>
+<h3 id='toc-27'>三、道具识别</h3>
+<p>道具的轮廓和结构应支持类别判断。功能重要的道具不应只依赖局部文字或微小颜色差异。</p>
+<h3 id='toc-28'>四、风格化与识别平衡</h3>
+<p>风格化可以简化或夸张形态，但需要保留足够的类别线索。过度抽象可能降低识别，过度写实细节也可能使关键结构被淹没。</p>
+<hr />
+<h2 id='toc-29'>本节学习检验</h2>
+<ol>
+<li>形态知觉与物体识别有什么区别？</li>
+<li>边缘和轮廓如何参与对象识别？</li>
+<li>为什么部件之间的结构关系很重要？</li>
+<li>上下文如何帮助识别，也可能如何造成误判？</li>
+<li>面孔识别为什么不能只看局部五官？</li>
+<li>游戏敌人为什么需要清晰的整体形态和功能线索？</li>
+</ol>
+<h2 id='toc-30'>核心术语</h2>
+<ul>
+<li>Shape Perception：形态知觉</li>
+<li>Object Recognition：物体识别</li>
+<li>Edge：边缘</li>
+<li>Contour：轮廓</li>
+<li>Feature：特征</li>
+<li>Part-based Recognition：基于部件的识别</li>
+<li>Configural Processing：整体配置加工</li>
+<li>Contextual Cue：上下文线索</li>
+<li>Category：类别</li>
+<li>Face Recognition：面孔识别</li>
+<li>Visual Agnosia：视觉失认</li>
+</ul>
+<h2 id='toc-31'>参考资料</h2>
+<ol>
+<li>広島大学 2026 年度《知覚・認知心理学》课程。<a href="https://momiji.hiroshima-u.ac.jp/syllabusHtml_en/2026_0101_AHA42001_en.html">https://momiji.hiroshima-u.ac.jp/syllabusHtml_en/2026_0101_AHA42001_en.html</a></li>
+<li>東北大学 2026 年度高次視覚情報课程。<a href="https://www.is.tohoku.ac.jp/media/files/edu/2026%E5%B9%B4%E5%BA%A6%E3%82%B7%E3%83%A9%E3%83%90%E3%82%B9%281%29.pdf">https://www.is.tohoku.ac.jp/media/files/edu/2026%E5%B9%B4%E5%BA%A6%E3%82%B7%E3%83%A9%E3%83%90%E3%82%B9%281%29.pdf</a></li>
+<li>立教大学 2026 年度《認知・行動・身体》课程。<a href="https://sy.rikkyo.ac.jp/web/preview.php?kodo_2=FD102&amp;nendo=2026">https://sy.rikkyo.ac.jp/web/preview.php?kodo_2=FD102&amp;nendo=2026</a></li>
+</ol>
+        </div>
+        <nav class="adjacent-articles" aria-label="前后篇目">
+          <a href="01.02.10.html"><span class="adjacent-label">上一篇</span><strong>01.02.10 视觉恒常性与知觉稳定</strong></a>
+          <a href="01.02.12.html"><span class="adjacent-label">下一篇</span><strong>01.02.12 视觉搜索、信息负荷与观察效率</strong></a>
+        </nav>
+      </article>
+    </main>
+    <aside class="reading-panel reader-contents" id="reading-contents">
+      <nav class="toc" data-toc aria-labelledby="reading-contents-heading">
+        <h2 class="panel-title" id="reading-contents-heading">本页目录</h2>
+        <ol class="toc-group">
+            <li><a href="#toc-01">学习目标</a></li>
+            <li><a href="#toc-02">01.02.11.01 从视觉特征到对象识别</a></li>
+            <li class="toc-sub"><a href="#toc-03">一、识别不只是看见轮廓</a></li>
+            <li class="toc-sub"><a href="#toc-04">二、形态知觉</a></li>
+            <li class="toc-sub"><a href="#toc-05">三、对象识别</a></li>
+            <li><a href="#toc-06">01.02.11.02 边缘、轮廓与形状特征</a></li>
+            <li class="toc-sub"><a href="#toc-07">一、边缘</a></li>
+            <li class="toc-sub"><a href="#toc-08">二、轮廓</a></li>
+            <li class="toc-sub"><a href="#toc-09">三、形状特征</a></li>
+            <li class="toc-sub"><a href="#toc-10">四、对游戏美术的意义</a></li>
+            <li><a href="#toc-11">01.02.11.03 整体、部件与结构关系</a></li>
+            <li class="toc-sub"><a href="#toc-12">一、整体识别</a></li>
+            <li class="toc-sub"><a href="#toc-13">二、部件识别</a></li>
+            <li class="toc-sub"><a href="#toc-14">三、结构关系</a></li>
+            <li class="toc-sub"><a href="#toc-15">四、识别的视角变化</a></li>
+            <li><a href="#toc-16">01.02.11.04 上下文、类别与经验</a></li>
+            <li class="toc-sub"><a href="#toc-17">一、上下文线索</a></li>
+            <li class="toc-sub"><a href="#toc-18">二、类别知识</a></li>
+            <li class="toc-sub"><a href="#toc-19">三、典型性与识别</a></li>
+            <li><a href="#toc-20">01.02.11.05 面孔识别与特殊对象识别</a></li>
+            <li class="toc-sub"><a href="#toc-21">一、面孔识别</a></li>
+            <li class="toc-sub"><a href="#toc-22">二、整体配置</a></li>
+            <li class="toc-sub"><a href="#toc-23">三、视觉失认</a></li>
+            <li><a href="#toc-24">01.02.11.06 物体识别规律在游戏美术中的应用</a></li>
+            <li class="toc-sub"><a href="#toc-25">一、角色识别</a></li>
+            <li class="toc-sub"><a href="#toc-26">二、敌人识别</a></li>
+            <li class="toc-sub"><a href="#toc-27">三、道具识别</a></li>
+            <li class="toc-sub"><a href="#toc-28">四、风格化与识别平衡</a></li>
+            <li><a href="#toc-29">本节学习检验</a></li>
+            <li><a href="#toc-30">核心术语</a></li>
+            <li><a href="#toc-31">参考资料</a></li>
+        </ol>
+      </nav>
+    </aside>
+    <dialog class="drawer" data-reader-drawer aria-labelledby="reader-drawer-title">
+      <div class="dialog-heading">
+        <h2 id="reader-drawer-title" data-drawer-title>阅读目录</h2>
+        <form method="dialog"><button class="small-button" type="submit" autofocus>关闭</button></form>
+      </div>
+      <div class="drawer-content" data-drawer-content></div>
+    </dialog>
+  </div>
+  <dialog class="figure-dialog" data-figure-dialog aria-labelledby="figure-dialog-title">
+    <div class="dialog-heading">
+      <h2 id="figure-dialog-title">图解查看</h2>
+      <div class="dialog-actions">
+        <button class="small-button" type="button" data-figure-size>原始尺寸</button>
+        <form method="dialog"><button class="small-button" type="submit" autofocus>关闭</button></form>
+      </div>
+    </div>
+    <div class="figure-dialog-content">
+      <figure class="diagram" data-figure-view tabindex="0" aria-label="图解">
+        <figcaption data-figure-caption></figcaption>
+      </figure>
+    </div>
+  </dialog>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>游戏美术专业图文百科全书</p>
+      <a href="../index.html#chapters">浏览章节目录</a>
+    </div>
+  </footer>
+</body>
+</html>

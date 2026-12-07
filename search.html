@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="检索游戏美术百科中已收录的标题、编号和正文。">
+  <title>搜索 · 游戏美术专业图文百科全书</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/search-index.js" defer></script>
+<script src="assets/search.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="index.html" aria-label="游戏美术专业图文百科全书首页">
+        <span class="wordmark-abbreviation">GAE.</span>
+        <span class="wordmark-name" lang="en">Game Art Encyclopedia</span>
+      </a>
+      <nav class="header-nav" aria-label="全站导航">
+        <a href="index.html">首页</a>
+        <a href="index.html#chapters">知识体系</a>
+      </nav>
+      <a class="global-search" href="search.html" aria-current="page">
+        <span class="search-icon" aria-hidden="true"></span><span>搜索</span>
+      </a>
+    </div>
+  </header>
+  <main id="main-content" data-search-page>
+    <header class="page-heading">
+      <div class="container search-page">
+        <nav class="breadcrumbs" aria-label="当前位置">
+          <a href="index.html">首页</a><span aria-hidden="true">/</span>
+          <span aria-current="page">搜索</span>
+        </nav>
+        <h1>搜索知识</h1>
+        <form class="site-search-form" action="search.html" method="get" role="search">
+        <label class="visually-hidden" for="search-query">搜索标题、编号或正文</label>
+        <input id="search-query" name="q" type="search" placeholder="搜索标题、编号或正文关键词">
+        <button type="submit">搜索</button>
+      </form>
+      </div>
+    </header>
+    <section class="container search-page search-body" aria-label="搜索结果">
+      <p class="search-status" data-search-status role="status">输入标题、编号或正文关键词，例如「格式塔」或「明暗」。</p>
+      <noscript><p>搜索需要浏览器启用 JavaScript。也可以<a href="index.html#chapters">浏览章节目录</a>。</p></noscript>
+      <ol class="search-results" data-search-results></ol>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>游戏美术专业图文百科全书</p>
+      <a href="index.html#chapters">浏览章节目录</a>
+    </div>
+  </footer>
+</body>
+</html>
